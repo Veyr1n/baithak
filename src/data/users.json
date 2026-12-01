@@ -1,0 +1,9 @@
+[
+  { "id": "user-choti-aapa", "displayName": "چھوٹی آپا", "handle": "choti_aapa", "avatarReference": "", "character": "چھوٹی آپا", "bio": "محلے کی بات پہلے سننے والی", "createdAt": "2026-01-01T08:00:00.000Z" },
+  { "id": "user-neela-tota", "displayName": "نیلا طوطا", "handle": "neela_tota", "avatarReference": "", "character": "نیلا طوطا", "bio": "ہر بات میں ایک سوال", "createdAt": "2026-01-02T08:00:00.000Z" },
+  { "id": "user-bara-buzurg", "displayName": "بڑا بزرگ", "handle": "bara_buzurg", "avatarReference": "", "character": "بڑا بزرگ", "bio": "چائے کے ساتھ دانش", "createdAt": "2026-01-03T08:00:00.000Z" },
+  { "id": "user-chai-wala", "displayName": "چائے والا", "handle": "chai_wala", "avatarReference": "", "character": "چائے والا", "bio": "پہلے چائے، پھر بات", "createdAt": "2026-01-04T08:00:00.000Z" },
+  { "id": "user-mohalla-khala", "displayName": "محلے کی خالہ", "handle": "mohalla_khala", "avatarReference": "", "character": "محلے کی خالہ", "bio": "خبر نہیں، مشاہدہ ہے", "createdAt": "2026-01-05T08:00:00.000Z" },
+  { "id": "user-silent-detective", "displayName": "خاموش جاسوس", "handle": "silent_detective", "avatarReference": "", "character": "خاموش جاسوس", "bio": "سب دیکھتا ہے، کم کہتا ہے", "createdAt": "2026-01-06T08:00:00.000Z" },
+  { "id": "user-zoya", "displayName": "زویہ", "handle": "zoya", "avatarReference": "", "character": "چھوٹی آپا", "bio": "قصے جمع کرنے والی", "createdAt": "2026-01-07T08:00:00.000Z" }
+]

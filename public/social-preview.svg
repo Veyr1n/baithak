@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">بیٹھک — چائے ٹھنڈی، باتیں گرم</title>
+  <desc id="desc">پاکستانی چائے کی محفل سے متاثر ایک گرم رنگوں والا social preview</desc>
+  <defs>
+    <pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="3" fill="#ffb52e" opacity=".55"/><circle cx="28" cy="28" r="2" fill="#29865c" opacity=".4"/></pattern>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffaf1"/><stop offset="1" stop-color="#f6ecd9"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#paper)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <path d="M0 52h1200M0 578h1200" stroke="#855331" stroke-width="18"/>
+  <path d="M0 52h1200M0 578h1200" stroke="#ffb52e" stroke-dasharray="2 30" stroke-linecap="round" stroke-width="8"/>
+  <g transform="translate(135 156)">
+    <ellipse cx="180" cy="290" rx="165" ry="30" fill="#e6d8c5"/>
+    <path d="M47 106h270v156a48 48 0 0 1-48 48H95a48 48 0 0 1-48-48z" fill="#e88136" stroke="#62401f" stroke-width="12"/>
+    <path d="M317 143h43a54 54 0 0 1 0 108h-43" fill="none" stroke="#62401f" stroke-width="12"/>
+    <ellipse cx="182" cy="106" rx="135" ry="42" fill="#ffb52e" stroke="#62401f" stroke-width="12"/>
+    <ellipse cx="182" cy="105" rx="105" ry="27" fill="#855331"/>
+    <path d="M126 71c-18-43 22-48 3-79M193 69c-18-43 22-48 3-79M260 71c-18-43 22-48 3-79" fill="none" stroke="#29865c" stroke-linecap="round" stroke-width="10"/>
+    <path d="M90 310h185" stroke="#62401f" stroke-linecap="round" stroke-width="14"/>
+  </g>
+  <g fill="#855331" font-family="serif" text-anchor="middle">
+    <text x="785" y="270" font-size="92" font-weight="700">بیٹھک</text>
+    <text x="795" y="355" fill="#29865c" font-size="43">چائے ٹھنڈی، باتیں گرم</text>
+    <text x="795" y="420" fill="#62401f" font-size="25">ایک خیالی پاکستانی ڈیجیٹل محفل</text>
+  </g>
+  <path d="M665 465c66-46 132 46 198 0s132 46 198 0" fill="none" stroke="#29865c" stroke-width="7"/>
+  <g fill="#ffb52e"><circle cx="650" cy="465" r="10"/><circle cx="1070" cy="465" r="10"/></g>
+</svg>

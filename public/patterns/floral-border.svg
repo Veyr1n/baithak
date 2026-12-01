@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 72" role="img">
+  <title>پاکستانی پھولوں والا بارڈر</title>
+  <rect width="720" height="72" fill="#6b1f67"/>
+  <path d="M0 10h720M0 62h720" stroke="#ffcf39" stroke-width="5"/>
+  <path d="M0 18h720M0 54h720" stroke="#fff8ea" stroke-width="2" stroke-dasharray="2 10"/>
+  <g fill="#ee5267" stroke="#fff8ea" stroke-width="2">
+    <path d="M62 36c-18-23-44-8-25 8-19 16 7 31 25 8 18 23 44 8 25-8 19-16-7-31-25-8Z"/>
+    <path d="M360 36c-18-23-44-8-25 8-19 16 7 31 25 8 18 23 44 8 25-8 19-16-7-31-25-8Z"/>
+    <path d="M658 36c-18-23-44-8-25 8-19 16 7 31 25 8 18 23 44 8 25-8 19-16-7-31-25-8Z"/>
+  </g>
+  <g fill="#ffcf39">
+    <circle cx="62" cy="36" r="7"/><circle cx="360" cy="36" r="7"/><circle cx="658" cy="36" r="7"/>
+  </g>
+  <g fill="#fff8ea">
+    <path d="m154 21 6 11 12 2-9 8 2 12-11-6-11 6 2-12-9-8 12-2Z"/>
+    <path d="m452 21 6 11 12 2-9 8 2 12-11-6-11 6 2-12-9-8 12-2Z"/>
+  </g>
+</svg>

@@ -1,0 +1,118 @@
+import type { Config } from 'tailwindcss';
+
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        page: 'var(--color-background-page)',
+        surface: 'var(--color-background-surface)',
+        muted: 'var(--color-background-muted)',
+        'brand-brown': 'var(--color-background-brand)',
+        primary: 'var(--color-text-primary)',
+        secondary: 'var(--color-text-secondary)',
+        subtle: 'var(--color-text-muted)',
+        disabled: 'var(--color-text-disabled)',
+        border: 'var(--color-border-default)',
+        focus: 'var(--color-border-focus)',
+        'focus-ring': 'var(--color-focus-ring)',
+        action: {
+          primary: 'var(--color-action-primary)',
+          'primary-hover': 'var(--color-action-primary-hover)',
+          'primary-pressed': 'var(--color-action-primary-pressed)',
+          secondary: 'var(--color-action-secondary)',
+          'secondary-hover': 'var(--color-action-secondary-hover)',
+          'secondary-pressed': 'var(--color-action-secondary-pressed)',
+          brand: 'var(--color-action-brand)',
+          'brand-hover': 'var(--color-action-brand-hover)',
+          'brand-pressed': 'var(--color-action-brand-pressed)',
+        },
+        status: {
+          success: 'var(--color-status-success)',
+          warning: 'var(--color-status-warning)',
+          neutral: 'var(--color-status-neutral)',
+          error: 'var(--color-status-error)',
+        },
+        'status-subtle': {
+          success: 'var(--color-status-success-subtle)',
+          warning: 'var(--color-status-warning-subtle)',
+          neutral: 'var(--color-status-neutral-subtle)',
+          error: 'var(--color-status-error-subtle)',
+        },
+        'on-primary': 'var(--color-text-on-primary)',
+        'on-secondary': 'var(--color-text-on-secondary)',
+        'on-brand': 'var(--color-text-on-brand)',
+        'on-error': 'var(--color-text-on-error)',
+      },
+      fontFamily: {
+        nastaliq: ['"Noto Nastaliq Urdu"', '"Noto Naskh Arabic"', 'serif'],
+        naskh: ['"Noto Naskh Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+      },
+      fontSize: {
+        display: ['var(--font-size-display)', { lineHeight: 'var(--line-height-display)' }],
+        'heading-1': [
+          'var(--font-size-heading-1)',
+          { lineHeight: 'var(--line-height-heading-1)' },
+        ],
+        'heading-2': [
+          'var(--font-size-heading-2)',
+          { lineHeight: 'var(--line-height-heading-2)' },
+        ],
+        'heading-3': [
+          'var(--font-size-heading-3)',
+          { lineHeight: 'var(--line-height-heading-3)' },
+        ],
+        'title-large': [
+          'var(--font-size-title-large)',
+          { lineHeight: 'var(--line-height-title-large)' },
+        ],
+        'body-large': [
+          'var(--font-size-body-large)',
+          { lineHeight: 'var(--line-height-body-large)' },
+        ],
+        body: ['var(--font-size-body)', { lineHeight: 'var(--line-height-body)' }],
+        'body-small': [
+          'var(--font-size-body-small)',
+          { lineHeight: 'var(--line-height-body-small)' },
+        ],
+        caption: ['var(--font-size-caption)', { lineHeight: 'var(--line-height-caption)' }],
+      },
+      spacing: {
+        0: 'var(--space-0)',
+        xs: 'var(--space-xs)',
+        sm: 'var(--space-sm)',
+        md: 'var(--space-md)',
+        lg: 'var(--space-lg)',
+        xl: 'var(--space-xl)',
+        '2xl': 'var(--space-2xl)',
+        '3xl': 'var(--space-3xl)',
+        '4xl': 'var(--space-4xl)',
+        '5xl': 'var(--space-5xl)',
+      },
+      borderRadius: {
+        xs: 'var(--radius-xs)',
+        sm: 'var(--radius-sm)',
+        md: 'var(--radius-md)',
+        lg: 'var(--radius-lg)',
+        xl: 'var(--radius-xl)',
+        full: 'var(--radius-full)',
+      },
+      boxShadow: {
+        none: 'var(--shadow-none)',
+        sm: 'var(--shadow-sm)',
+        md: 'var(--shadow-md)',
+        lg: 'var(--shadow-lg)',
+      },
+      screens: {
+        xs: '360px',
+        sm: '640px',
+        md: '768px',
+        lg: '1024px',
+        xl: '1280px',
+        '2xl': '1440px',
+        ultra: '1920px',
+      },
+    },
+  },
+  plugins: [],
+} satisfies Config;

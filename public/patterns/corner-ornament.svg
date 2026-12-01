@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img">
+  <title>پھولوں والا کونے کا نقش</title>
+  <path d="M4 156C20 84 84 20 156 4" fill="none" stroke="#29865c" stroke-width="5"/>
+  <path d="M20 144C39 91 91 39 144 20" fill="none" stroke="#ffb52e" stroke-width="3"/>
+  <g fill="#ee5267" stroke="#fffbf4" stroke-width="2">
+    <path d="M67 71c-13-18-34-7-20 7-14 14 7 25 20 7 13 18 34 7 20-7 14-14-7-25-20-7Z"/>
+    <path d="M122 27c-11-14-28-6-17 6-11 12 6 20 17 6 11 14 28 6 17-6 11-12-6-20-17-6Z"/>
+  </g>
+  <circle cx="67" cy="78" r="6" fill="#ffb52e"/>
+  <circle cx="122" cy="33" r="5" fill="#ffb52e"/>
+</svg>

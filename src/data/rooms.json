@@ -1,0 +1,138 @@
+[
+  {
+    "id": "neighbourhood",
+    "route": "/rooms/neighbourhood",
+    "title": "گھر اور محلہ",
+    "tagline": "دیواروں کے بھی کان ہوتے ہیں!",
+    "description": "اپنے محلے، پڑوسیوں اور روزمرہ زندگی کی دلچسپ باتیں یہاں سنائیں۔",
+    "iconReference": "home",
+    "illustrationReference": "/illustrations/neighbourhood.svg",
+    "decorativeAccent": "mustard",
+    "subcategories": [
+      { "id": "neighbours", "label": "پڑوسی" },
+      { "id": "neighbourhood-news", "label": "محلے کی خبریں" },
+      { "id": "utilities", "label": "بجلی پانی" },
+      { "id": "aunties", "label": "محلے کی آنٹیاں" },
+      { "id": "daily-tales", "label": "روزمرہ کے قصے" }
+    ]
+  },
+  {
+    "id": "family",
+    "route": "/rooms/family",
+    "title": "خاندان اور رشتے",
+    "tagline": "رشتے اپنے، کہانیاں الگ الگ!",
+    "description": "خاندان، رشتے داروں اور گھریلو زندگی کے مزاحیہ قصوں کی بیٹھک۔",
+    "iconReference": "users",
+    "illustrationReference": "/illustrations/family.svg",
+    "decorativeAccent": "green",
+    "subcategories": [
+      { "id": "in-laws", "label": "سسرال" },
+      { "id": "relatives", "label": "رشتے دار" },
+      { "id": "family-politics", "label": "خاندانی سیاست" },
+      { "id": "home-tales", "label": "گھریلو قصے" },
+      { "id": "family-groups", "label": "خاندانی گروپ" }
+    ]
+  },
+  {
+    "id": "weddings",
+    "route": "/rooms/weddings",
+    "title": "شادی بیاہ",
+    "tagline": "شادی دو لوگوں کی، باتیں پورے خاندان کی!",
+    "description": "رشتوں سے بارات تک، شادی کی ہر دلچسپ کہانی یہاں ملے گی۔",
+    "iconReference": "sparkles",
+    "illustrationReference": "/illustrations/weddings.svg",
+    "decorativeAccent": "orange",
+    "subcategories": [
+      { "id": "rishtas", "label": "رشتے" },
+      { "id": "engagement", "label": "منگنی" },
+      { "id": "mehndi", "label": "مہندی" },
+      { "id": "baraat", "label": "بارات" },
+      { "id": "walima", "label": "ولیمہ" }
+    ]
+  },
+  {
+    "id": "workplace",
+    "route": "/rooms/workplace",
+    "title": "دفتر اور کاروبار",
+    "tagline": "کام کم، باتیں زیادہ!",
+    "description": "دفتر کی میٹنگز، باس اور ساتھی ملازمین کے مزاحیہ قصے۔",
+    "iconReference": "briefcase-business",
+    "illustrationReference": "/illustrations/workplace.svg",
+    "decorativeAccent": "brown",
+    "subcategories": [
+      { "id": "bosses", "label": "باس" },
+      { "id": "meetings", "label": "میٹنگز" },
+      { "id": "salary", "label": "تنخواہ" },
+      { "id": "office-politics", "label": "دفتری سیاست" },
+      { "id": "colleagues", "label": "ساتھی ملازمین" }
+    ]
+  },
+  {
+    "id": "education",
+    "route": "/rooms/education",
+    "title": "تعلیمی ادارے",
+    "tagline": "پڑھائی اپنی جگہ، گپ شپ اپنی جگہ!",
+    "description": "اسکول، کالج اور یونیورسٹی کی یادگار اور دلچسپ باتیں۔",
+    "iconReference": "graduation-cap",
+    "illustrationReference": "/illustrations/education.svg",
+    "decorativeAccent": "green",
+    "subcategories": [
+      { "id": "school", "label": "اسکول" },
+      { "id": "college", "label": "کالج" },
+      { "id": "university", "label": "یونیورسٹی" },
+      { "id": "exams", "label": "امتحانات" },
+      { "id": "teachers", "label": "اساتذہ" }
+    ]
+  },
+  {
+    "id": "entertainment",
+    "route": "/rooms/entertainment",
+    "title": "شوبز اور کھیل",
+    "tagline": "کچھ پردے کے آگے، کچھ پردے کے پیچھے!",
+    "description": "ڈراموں، فلموں، کھیلوں اور تفریح کی دنیا کی مزاحیہ باتیں۔",
+    "iconReference": "clapperboard",
+    "illustrationReference": "/illustrations/entertainment.svg",
+    "decorativeAccent": "orange",
+    "subcategories": [
+      { "id": "dramas", "label": "ڈرامے" },
+      { "id": "films", "label": "فلمیں" },
+      { "id": "cricket", "label": "کرکٹ" },
+      { "id": "social-media", "label": "سوشل میڈیا" },
+      { "id": "fun", "label": "تفریح" }
+    ]
+  },
+  {
+    "id": "organizations",
+    "route": "/rooms/organizations",
+    "title": "ادارے اور کمپنیاں",
+    "tagline": "بڑے ادارے، بڑی بڑی باتیں!",
+    "description": "نوکریوں، انٹرویوز اور اداروں کے دلچسپ تجربات کی بیٹھک۔",
+    "iconReference": "building-2",
+    "illustrationReference": "/illustrations/organizations.svg",
+    "decorativeAccent": "mustard",
+    "subcategories": [
+      { "id": "companies", "label": "کمپنیاں" },
+      { "id": "public-institutions", "label": "سرکاری ادارے" },
+      { "id": "jobs", "label": "نوکریاں" },
+      { "id": "interviews", "label": "انٹرویوز" },
+      { "id": "institution-tales", "label": "اداروں کے قصے" }
+    ]
+  },
+  {
+    "id": "random",
+    "route": "/rooms/random",
+    "title": "متفرق",
+    "tagline": "جن باتوں کا کوئی ٹھکانہ نہیں!",
+    "description": "عجیب سوالات، بے مقصد بحثیں اور وہ باتیں جو کسی دوسرے کمرے میں نہیں آتیں۔",
+    "iconReference": "coffee",
+    "illustrationReference": "/illustrations/random.svg",
+    "decorativeAccent": "brown",
+    "subcategories": [
+      { "id": "odd-events", "label": "عجیب واقعات" },
+      { "id": "jokes", "label": "لطیفے" },
+      { "id": "daily-life", "label": "روزمرہ زندگی" },
+      { "id": "random-questions", "label": "بے مقصد سوالات" },
+      { "id": "interesting-tales", "label": "دلچسپ قصے" }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "leader-1", "rank": 1, "displayName": "چھوٹی آپا", "character": "چھوٹی آپا", "teaCups": 128 },
+  { "id": "leader-2", "rank": 2, "displayName": "نیلا طوطا", "character": "نیلا طوطا", "teaCups": 96 },
+  { "id": "leader-3", "rank": 3, "displayName": "چائے والا", "character": "چائے والا", "teaCups": 84 },
+  { "id": "leader-4", "rank": 4, "displayName": "محلے کی خالہ", "character": "محلے کی خالہ", "teaCups": 72 },
+  { "id": "leader-5", "rank": 5, "displayName": "خاموش جاسوس", "character": "خاموش جاسوس", "teaCups": 61 }
+]

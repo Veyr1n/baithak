@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 80" role="img">
+  <title>لہراتی آرائشی لکیر</title>
+  <path d="M0 38C60 2 120 2 180 38s120 36 180 0 120-36 180 0 120 36 180 0" fill="none" stroke="#6b1f67" stroke-width="20"/>
+  <path d="M0 38C60 2 120 2 180 38s120 36 180 0 120-36 180 0 120 36 180 0" fill="none" stroke="#29865c" stroke-width="8"/>
+  <path d="M0 38C60 2 120 2 180 38s120 36 180 0 120-36 180 0 120 36 180 0" fill="none" stroke="#fff8ea" stroke-width="3"/>
+  <g fill="#ffb52e">
+    <circle cx="90" cy="22" r="5"/><circle cx="270" cy="54" r="5"/><circle cx="450" cy="22" r="5"/><circle cx="630" cy="54" r="5"/>
+  </g>
+</svg>

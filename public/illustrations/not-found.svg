@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img" aria-labelledby="title desc">
+  <title id="title">راستہ ڈھونڈتا ہوا خیالی طوطا</title>
+  <desc id="desc">گرم رنگوں میں ایک طوطا اور راستہ دکھانے والا sign</desc>
+  <rect width="480" height="260" rx="28" fill="#faf1e2"/>
+  <path d="M36 210c84-28 145-20 210 0 65 20 123 18 198-7" fill="none" stroke="#29865c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M314 204V74M314 79h104l-22 31 22 31H314" fill="#ffb52e" stroke="#855331" stroke-width="7" stroke-linejoin="round"/>
+  <text x="330" y="109" fill="#62401f" font-family="serif" font-size="21">ادھر؟</text>
+  <ellipse cx="166" cy="176" rx="65" ry="18" fill="#e6d8c5"/>
+  <path d="M117 166c-13-51 10-91 52-98 39-7 70 22 65 66-4 37-33 53-74 48z" fill="#29865c" stroke="#62401f" stroke-width="7"/>
+  <circle cx="183" cy="99" r="24" fill="#ffb52e" stroke="#62401f" stroke-width="6"/>
+  <circle cx="194" cy="93" r="5" fill="#35251c"/><path d="m214 103 34 13-31 16" fill="#e88136" stroke="#62401f" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M165 122c15 13 30 14 44 0" fill="none" stroke="#62401f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M113 144 72 128l13 35" fill="#855331" stroke="#62401f" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="143" cy="99" r="21" fill="#fff" stroke="#62401f" stroke-width="5"/><circle cx="147" cy="99" r="6" fill="#35251c"/>
+</svg>

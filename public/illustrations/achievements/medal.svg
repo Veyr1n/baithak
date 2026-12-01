@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="تمغہ">
+  <path d="M53 18h21l7 38H60zM86 18h21L97 56H76z" fill="#29865c"/>
+  <circle cx="80" cy="88" r="43" fill="#ffb52e" stroke="#855331" stroke-width="7"/>
+  <circle cx="80" cy="88" r="28" fill="#fff7e9" stroke="#855331" stroke-width="4"/>
+  <path d="m80 66 7 14 15 2-11 11 3 15-14-7-14 7 3-15-11-11 15-2z" fill="#e88136"/>
+  <path d="M46 126 35 150l28-10 17 18 7-28zM114 126l11 24-28-10-17 18-7-28z" fill="#c93d35"/>
+</svg>

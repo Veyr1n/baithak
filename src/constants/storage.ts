@@ -1,0 +1,26 @@
+export const STORAGE_KEY_PREFIX = 'baithak:v1:';
+
+export const STORAGE_KEYS = {
+  preferences: `${STORAGE_KEY_PREFIX}user-preferences`,
+  savedPosts: `${STORAGE_KEY_PREFIX}saved-posts`,
+  postInteractions: `${STORAGE_KEY_PREFIX}post-interactions`,
+  postReports: `${STORAGE_KEY_PREFIX}post-reports`,
+  comments: `${STORAGE_KEY_PREFIX}comments`,
+  createdPosts: `${STORAGE_KEY_PREFIX}created-posts`,
+  postEdits: `${STORAGE_KEY_PREFIX}post-edits`,
+  deletedPosts: `${STORAGE_KEY_PREFIX}deleted-posts`,
+  postDrafts: `${STORAGE_KEY_PREFIX}post-drafts`,
+  profile: `${STORAGE_KEY_PREFIX}profile`,
+  searchHistory: `${STORAGE_KEY_PREFIX}search-history`,
+  teaWallet: `${STORAGE_KEY_PREFIX}tea-wallet`,
+  teaTransactions: `${STORAGE_KEY_PREFIX}tea-transactions`,
+  rewardClaims: `${STORAGE_KEY_PREFIX}reward-claims`,
+  unlockedPosts: `${STORAGE_KEY_PREFIX}unlocked-posts`,
+  pollVotes: `${STORAGE_KEY_PREFIX}poll-votes`,
+  commentInteractions: `${STORAGE_KEY_PREFIX}comment-interactions`,
+  commentReports: `${STORAGE_KEY_PREFIX}comment-reports`,
+  visitedRooms: `${STORAGE_KEY_PREFIX}visited-rooms`,
+  achievements: `${STORAGE_KEY_PREFIX}achievements`,
+  notifications: `${STORAGE_KEY_PREFIX}notifications`,
+  feedbackDraft: `${STORAGE_KEY_PREFIX}feedback-draft`,
+} as const;

@@ -1,0 +1,7 @@
+[
+  { "id": "wedding-stories", "title": "شادی کے قصے", "discussionCount": 128, "trend": "up" },
+  { "id": "office-talk", "title": "دفتر کی باتیں", "discussionCount": 96, "trend": "up" },
+  { "id": "neighbourhood-news", "title": "محلے کی خبریں", "discussionCount": 74, "trend": "steady" },
+  { "id": "relationship-stories", "title": "رشتوں کی کہانیاں", "discussionCount": 58, "trend": "up" },
+  { "id": "cricket-fever", "title": "کرکٹ کا بخار", "discussionCount": 42, "trend": "steady" }
+]
