@@ -32,7 +32,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
   };
 
   return (
-    <header className="sticky top-0 z-30 bg-[#4e2a14] text-[#fff8eb] shadow-md">
+    <header className="relative z-30 bg-[#4e2a14] text-[#fff8eb] shadow-md">
       <div className="mx-auto flex min-h-[124px] max-w-[1440px] items-center justify-between gap-xl px-lg py-lg sm:px-xl lg:px-3xl">
         {/* Right side (RTL start): Brand Logo + Search Bar right beside it */}
         <div className="flex min-w-0 flex-1 items-center gap-xl lg:gap-2xl">
