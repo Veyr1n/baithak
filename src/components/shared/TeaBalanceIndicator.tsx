@@ -20,15 +20,15 @@ export function TeaBalanceIndicator({ balance, compact = false, className }: Tea
     <Link
       to={APP_PATHS.wallet}
       className={cn(
-        'focus-ring inline-flex min-h-11 items-center gap-sm rounded-full border border-[#e09d1b] bg-[#f7b731] px-lg py-xs text-[#3b1f0e] shadow-sm transition-colors hover:bg-[#ffca4b]',
+        'focus-ring inline-flex h-11 items-center justify-center gap-sm rounded-full border border-[#e09d1b] bg-[#f7b731] px-lg text-[#3b1f0e] shadow-sm transition-colors hover:bg-[#ffca4b]',
         compact && 'px-md',
         className
       )}
       aria-label={accessibleLabel}
     >
       <DecorativePattern variant="chai-cup" className="h-7 w-8 shrink-0 object-contain" />
-      <span className="inline-flex items-center gap-1.5 whitespace-nowrap font-urdu text-body-small font-bold leading-none" dir="rtl">
-        <span dir="ltr" className="font-sans font-extrabold">{displayedBalance}</span>
+      <span className="inline-flex items-center gap-1.5 whitespace-nowrap font-naskh text-body-small font-bold leading-normal" dir="rtl">
+        <span dir="ltr" className="font-sans font-extrabold leading-none">{displayedBalance}</span>
         <span>پیالیاں</span>
       </span>
     </Link>
