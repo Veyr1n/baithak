@@ -14,21 +14,22 @@ export interface TeaBalanceIndicatorProps {
 export function TeaBalanceIndicator({ balance, compact = false, className }: TeaBalanceIndicatorProps) {
   const { teaBalance } = useBaithak();
   const displayedBalance = balance ?? teaBalance;
-  const accessibleLabel = `آپ کے پاس ${displayedBalance} پیالیاں ہیں`;
+  const accessibleLabel = `${displayedBalance} پیالیاں`;
 
   return (
     <Link
       to={APP_PATHS.wallet}
       className={cn(
-        'focus-ring inline-flex min-h-11 items-center gap-sm rounded-full border border-[#e09d1b] bg-[#f7b731] px-lg py-xs text-[#3b1f0e] shadow-sm transition-colors hover:bg-[#ffca4b]',
-        compact && 'px-md',
+        'focus-ring inline-flex min-h-11 items-center gap-sm rounded-full border border-[#e09d1b] bg-[#f7b731] px-md py-xs text-[#3b1f0e] shadow-sm transition-colors hover:bg-[#ffca4b]',
+        compact && 'px-sm',
         className
       )}
       aria-label={accessibleLabel}
     >
       <DecorativePattern variant="chai-cup" className="h-7 w-8 shrink-0 object-contain" />
       <span className="whitespace-nowrap font-urdu text-body-small font-bold leading-none" dir="rtl">
-        آپ کے پاس <span dir="ltr" className="mx-0.5 font-sans font-extrabold">{displayedBalance}</span> پیالیاں ہیں
+        <span dir="ltr" className="me-1 font-sans font-extrabold">{displayedBalance}</span>
+        پیالیاں
       </span>
     </Link>
   );
