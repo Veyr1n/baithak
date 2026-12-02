@@ -18,9 +18,16 @@ export function RoomTrendingTopicsCard({ roomId }: { roomId: string }) {
   const topics = rankTrendingPosts(roomPosts, { period: 'all', roomId }, getDisplayedVoteScore, getDisplayedCommentCount).slice(0, 5);
 
   return (
-    <Card variant="elevated" as="section">
-      <CardHeader><div className="flex items-center gap-sm"><span className="flex h-9 w-9 items-center justify-center rounded-full bg-status-subtle-warning text-status-warning"><Flame aria-hidden="true" className="h-5 w-5" /></span><CardTitle>اس کمرے کی گرما گرم باتیں</CardTitle></div></CardHeader>
-      <CardContent>
+    <Card variant="elevated" as="section" className="overflow-hidden border border-[#b59779]/60">
+      <CardHeader className="border-b border-[#3b1f0e] bg-[#4e2a14] px-lg py-md text-[#fff8eb]">
+        <div className="flex items-center gap-sm">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e0a83b]/40 bg-[#5c3319] text-[#ffd269]">
+            <Flame aria-hidden="true" className="h-5 w-5" />
+          </span>
+          <CardTitle className="text-[#fff8eb]">اس کمرے کی گرما گرم باتیں</CardTitle>
+        </div>
+      </CardHeader>
+      <CardContent className="pt-lg">
         <ol className="space-y-sm" aria-label={`${room.title} کی گرما گرم باتیں`}>
           {topics.map((post, index) => (
             <li key={post.id}>
