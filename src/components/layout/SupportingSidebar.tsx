@@ -10,8 +10,8 @@ export function SupportingSidebar() {
 
   return (
     <aside className="hidden min-w-0 space-y-xl xl:block" aria-label="بیٹھک کی معاون معلومات">
-      {roomId ? <RoomTrendingTopicsCard roomId={roomId} /> : <TrendingTopicsCard />}
       <LeaderboardPreview />
+      {roomId ? <RoomTrendingTopicsCard roomId={roomId} /> : <TrendingTopicsCard />}
     </aside>
   );
 }
