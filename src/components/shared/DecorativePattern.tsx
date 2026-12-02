@@ -22,6 +22,10 @@ export interface DecorativePatternProps extends Omit<ImgHTMLAttributes<HTMLImage
 }
 
 export function DecorativePattern({ variant, className, ...props }: DecorativePatternProps) {
+  if (variant === 'corner-ornament') {
+    return null;
+  }
+
   return (
     <img
       src={patternSources[variant]}
