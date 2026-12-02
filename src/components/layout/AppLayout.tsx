@@ -24,20 +24,30 @@ export function AppLayout({ showSupportingSidebar = true, wideContent = false }:
   }, [location.pathname, location.search]);
 
   return (
-    <div className="min-h-screen bg-page">
+    <div className="flex min-h-screen flex-col bg-page">
       <a href="#main-content" className="skip-link focus-ring z-50 rounded-md bg-action-secondary px-lg py-sm font-naskh text-body-small text-on-secondary">
         مرکزی مواد پر جائیں
       </a>
       <AppHeader onMenuOpen={() => setDrawer('menu')} />
-      <div className={cn(
-        'mx-auto grid max-w-[1440px] items-start gap-xl px-lg py-xl sm:px-xl lg:px-3xl lg:py-2xl',
-        showSupportingSidebar
-          ? (wideContent ? 'lg:grid-cols-[minmax(210px,240px)_minmax(0,1fr)] xl:grid-cols-[minmax(220px,240px)_minmax(0,1fr)_minmax(240px,280px)]' : 'lg:grid-cols-[minmax(200px,230px)_minmax(0,1fr)] xl:grid-cols-[minmax(220px,250px)_minmax(0,1fr)_minmax(240px,280px)]')
-          : (wideContent ? 'lg:grid-cols-[minmax(210px,240px)_minmax(0,1fr)]' : 'lg:grid-cols-[minmax(200px,230px)_minmax(0,1fr)]'),
-      )}>
+      <div
+        className={cn(
+          'mx-auto grid w-full max-w-[1440px] flex-1 items-stretch gap-xl px-lg py-xl sm:px-xl lg:py-0 lg:pe-xl lg:ps-0',
+          showSupportingSidebar
+            ? (wideContent
+                ? 'lg:grid-cols-[215px_minmax(0,1fr)] xl:grid-cols-[220px_minmax(0,1fr)_minmax(240px,270px)]'
+                : 'lg:grid-cols-[215px_minmax(0,1fr)] xl:grid-cols-[220px_minmax(0,1fr)_minmax(240px,270px)]')
+            : 'lg:grid-cols-[215px_minmax(0,1fr)]',
+        )}
+      >
         <NavigationSidebar />
-        <MainContent><Outlet /></MainContent>
-        {showSupportingSidebar && <SupportingSidebar />}
+        <div className="min-w-0 lg:py-xl">
+          <MainContent><Outlet /></MainContent>
+        </div>
+        {showSupportingSidebar && (
+          <div className="min-w-0 lg:py-xl">
+            <SupportingSidebar />
+          </div>
+        )}
       </div>
       <AppFooter />
       <MobileNavigation onRoomsOpen={() => setDrawer('rooms')} />
