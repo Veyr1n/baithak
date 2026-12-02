@@ -37,7 +37,15 @@ export function EditProfileDialog({ open, onClose }: { open: boolean; onClose: (
       return;
     }
     const character = CHARACTER_BY_ID.get(characterId);
-    const persisted = saveProfile({ ...profile, nickname: nickname.trim(), characterId, avatar: character?.avatarReference ?? profile.avatar, bio: bio.trim().slice(0, 160), province, city });
+    const persisted = saveProfile({
+      ...profile,
+      nickname: nickname.trim(),
+      characterId,
+      avatar: character?.avatarReference ?? profile.avatar,
+      bio: bio.trim().slice(0, 160),
+      province,
+      city,
+    });
     if (persisted) {
       showToast({ title: 'آپ کی پہچان بدل گئی!', variant: 'success' });
       onClose();
@@ -47,5 +55,56 @@ export function EditProfileDialog({ open, onClose }: { open: boolean; onClose: (
     setError('تبدیلی اسی session میں رکھی گئی ہے؛ Local Storage دستیاب نہیں تھی۔');
   };
 
-  return <Dialog open={open} onClose={onClose} title="اپنی پہچان بدلیں" description="آپ کی اصل شناخت اور پچھلی سرگرمی برقرار رہے گی۔" footer={<><Button variant="ghost" onClick={onClose}>رہنے دیں</Button><Button onClick={save}>تبدیلیاں محفوظ کریں</Button></>}><div className="max-h-[65vh] space-y-lg overflow-y-auto pe-xs"><CharacterSelector value={characterId} onChange={setCharacterId} /><Input label="آپ کا نام" value={nickname} maxLength={30} error={error} onChange={(event) => { setNickname(event.target.value); setError(undefined); }} /><Textarea label="مختصر تعارف (اختیاری)" value={bio} maxLength={160} showCharacterCount autoResize onChange={(event) => setBio(event.target.value)} /><ProfileLocationFields province={province} city={city} onProvinceChange={(value) => { setProvince(value || null); setCity(null); }} onCityChange={(value) => setCity(value || null)} />{!persistenceAvailable && <p className="font-naskh text-caption text-status-warning">Local Storage دستیاب نہیں؛ تبدیلی صرف اس session میں رہے گی۔</p>}</div></Dialog>;
+  return (
+    <Dialog
+      open={open}
+      onClose={onClose}
+      title="اپنی پہچان بدلیں"
+      description="آپ کی اصل شناخت اور پچھلی سرگرمی برقرار رہے گی۔"
+      footer={
+        <>
+          <Button variant="ghost" onClick={onClose}>
+            رہنے دیں
+          </Button>
+          <Button onClick={save}>تبدیلیاں محفوظ کریں</Button>
+        </>
+      }
+    >
+      <div className="space-y-lg">
+        <CharacterSelector value={characterId} onChange={setCharacterId} />
+        <Input
+          label="آپ کا نام"
+          value={nickname}
+          maxLength={30}
+          error={error}
+          onChange={(event) => {
+            setNickname(event.target.value);
+            setError(undefined);
+          }}
+        />
+        <Textarea
+          label="مختصر تعارف (اختیاری)"
+          value={bio}
+          maxLength={160}
+          showCharacterCount
+          autoResize
+          onChange={(event) => setBio(event.target.value)}
+        />
+        <ProfileLocationFields
+          province={province}
+          city={city}
+          onProvinceChange={(value) => {
+            setProvince(value || null);
+            setCity(null);
+          }}
+          onCityChange={(value) => setCity(value || null)}
+        />
+        {!persistenceAvailable && (
+          <p className="font-naskh text-caption text-status-warning">
+            Local Storage دستیاب نہیں؛ تبدیلی صرف اس session میں رہے گی۔
+          </p>
+        )}
+      </div>
+    </Dialog>
+  );
 }
