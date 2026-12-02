@@ -14,12 +14,12 @@ export function TrendingTopicsCard() {
 
   return (
     <Card variant="elevated" as="section" className="overflow-hidden border border-[#b59779]/60">
-      <CardHeader className="border-b border-[#3b1f0e] bg-[#4e2a14] px-lg py-md text-[#fff8eb]">
+      <CardHeader className="border-b border-[#3b1f0e] bg-[#4e2a14] px-lg py-md !text-[#fff8eb]">
         <div className="flex items-center gap-sm">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e0a83b]/40 bg-[#5c3319] text-[#ffd269]">
             <Flame aria-hidden="true" className="h-5 w-5" />
           </span>
-          <CardTitle className="text-[#fff8eb]">گرما گرم موضوعات</CardTitle>
+          <CardTitle className="leading-relaxed !text-[#fff8eb]">گرما گرم موضوعات</CardTitle>
         </div>
       </CardHeader>
       <CardContent className="pt-lg">
