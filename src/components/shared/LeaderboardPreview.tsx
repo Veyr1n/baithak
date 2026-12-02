@@ -12,9 +12,16 @@ export function LeaderboardPreview() {
   const { leaderboard } = useBaithak();
   const entries = leaderboard.slice(0, 5);
   return (
-    <Card variant="elevated" as="section">
-      <CardHeader><div className="flex items-center gap-sm"><span className="flex h-9 w-9 items-center justify-center rounded-full bg-status-subtle-success text-status-success"><Trophy aria-hidden="true" className="h-5 w-5" /></span><CardTitle>ٹاپ گپ باز</CardTitle></div></CardHeader>
-      <CardContent>
+    <Card variant="elevated" as="section" className="overflow-hidden border border-[#b59779]/60">
+      <CardHeader className="border-b border-[#3b1f0e] bg-[#4e2a14] px-lg py-md text-[#fff8eb]">
+        <div className="flex items-center gap-sm">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e0a83b]/40 bg-[#5c3319] text-[#ffd269]">
+            <Trophy aria-hidden="true" className="h-5 w-5" />
+          </span>
+          <CardTitle className="text-[#fff8eb]">ٹاپ گپ باز</CardTitle>
+        </div>
+      </CardHeader>
+      <CardContent className="pt-lg">
         {entries.length === 0 ? (
           <EmptyState heading="ابھی کوئی گپ باز نہیں" description="بیٹھک کی پہلی بات کا انتظار ہے۔" />
         ) : (
