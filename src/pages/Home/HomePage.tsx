@@ -7,7 +7,6 @@ import { GossipFeed } from '@/components/posts/GossipFeed';
 import { InlineAlert } from '@/components/ui/InlineAlert';
 import { CreatePostEntry } from '@/pages/Home/CreatePostEntry';
 import { FeedToolbar } from '@/pages/Home/FeedToolbar';
-import { HomeWelcome } from '@/pages/Home/HomeWelcome';
 import { useFeedFilters } from '@/hooks/useFeedFilters';
 import { filterAndSortPosts } from '@/utils/feedFilters';
 
@@ -34,7 +33,6 @@ export default function HomePage() {
   const hasMorePosts = visibleCount < filteredPosts.length;
   return (
     <div className="space-y-xl">
-      <HomeWelcome />
       <CreatePostEntry />
       {!persistenceAvailable && <InlineAlert variant="warning" title="باتیں عارضی طور پر محفوظ ہوں گی۔">اس براؤزر کی Local Storage دستیاب نہیں، اس لیے تازہ interactions صرف اس session تک رہیں گے۔</InlineAlert>}
       <FeedToolbar filters={filters} resultCount={filteredPosts.length} onUpdate={updateFilters} onReset={resetFilters} />
