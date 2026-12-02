@@ -1,7 +1,7 @@
 :root {
   /* Primitive colour tokens */
   --primitive-chai-brown: #855331;
-  --primitive-dark-brown: #62401f;
+  --primitive-dark-brown: #4e2a14;
   --primitive-mustard: #ffb52e;
   --primitive-green: #29865c;
   --primitive-cream: #faf1e2;
@@ -10,7 +10,7 @@
   --primitive-border: #e6d8c5;
   --primitive-primary-text: #35251c;
   --primitive-secondary-text: #62442c;
-  --primitive-muted-text: #887664;
+  --primitive-muted-text: #7a6856;
   --primitive-disabled-text: #c5b9a8;
   --primitive-white: #ffffff;
   --primitive-rumour: #e88136;
@@ -31,25 +31,27 @@
   --space-4xl: 64px;
   --space-5xl: 80px;
 
-  /* Primitive typography tokens */
-  --font-size-display: 40px;
-  --font-size-heading-1: 32px;
-  --font-size-heading-2: 26px;
-  --font-size-heading-3: 22px;
-  --font-size-title-large: 20px;
-  --font-size-body-large: 18px;
-  --font-size-body: 16px;
-  --font-size-body-small: 14px;
-  --font-size-caption: 12px;
-  --line-height-display: 80px;
-  --line-height-heading-1: 64px;
+  /* Primitive typography tokens — scaled up for clear Urdu Nastaliq legibility */
+  --font-size-display: 46px;
+  --font-size-heading-1: 36px;
+  --font-size-heading-2: 30px;
+  --font-size-heading-3: 25px;
+  --font-size-title-large: 22px;
+  --font-size-body-large: 20px;
+  --font-size-body: 18px;
+  --font-size-body-small: 16px;
+  --font-size-caption: 14px;
+
+  /* Balanced line-heights so Nastaliq ascenders/descenders don't collide or scatter */
+  --line-height-display: 78px;
+  --line-height-heading-1: 62px;
   --line-height-heading-2: 52px;
   --line-height-heading-3: 44px;
   --line-height-title-large: 40px;
   --line-height-body-large: 36px;
-  --line-height-body: 32px;
-  --line-height-body-small: 28px;
-  --line-height-caption: 24px;
+  --line-height-body: 33px;
+  --line-height-body-small: 29px;
+  --line-height-caption: 25px;
 
   /* Primitive radius tokens */
   --radius-xs: 4px;
@@ -136,15 +138,15 @@
 }
 
 :root[data-text-size='large'] {
-  --font-size-body: 18px;
-  --font-size-body-small: 16px;
-  --font-size-caption: 14px;
-  --font-size-title-large: 22px;
+  --font-size-body: 20px;
+  --font-size-body-small: 18px;
+  --font-size-caption: 16px;
+  --font-size-title-large: 24px;
 }
 
 :root[data-reading-spacing='comfortable'] {
   --line-height-body: 38px;
-  --line-height-body-small: 32px;
+  --line-height-body-small: 34px;
   --line-height-body-large: 42px;
 }
 
