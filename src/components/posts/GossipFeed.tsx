@@ -52,7 +52,10 @@ export function GossipFeed({ posts, allPostsCount, users, filters, error, onRese
 
   return (
     <section aria-label="بیٹھک کی گپ شپ" aria-live="polite">
-      <div className="mb-md flex items-center justify-between gap-md"><h2 className="font-urdu text-heading-3 font-semibold text-primary">{sectionTitle}</h2><span className="font-naskh text-caption text-subtle"><span dir="ltr">{posts.length}</span> دکھائی جا رہی ہیں</span></div>
+      <div className="mb-lg flex items-center justify-between gap-md">
+        <h2 className="font-urdu text-[28px] font-bold leading-[1.6] text-primary sm:text-[32px]">{sectionTitle}</h2>
+        <span className="font-naskh text-body-small text-subtle"><span dir="ltr">{posts.length}</span> دکھائی جا رہی ہیں</span>
+      </div>
       <div className="space-y-lg">{posts.map((post) => <PostPreviewCard key={post.id} post={post} author={usersById.get(post.authorId)} savedAt={savedAtByPostId?.get(post.id)} />)}</div>
     </section>
   );
