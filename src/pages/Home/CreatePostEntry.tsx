@@ -2,7 +2,6 @@ import { Plus } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 import { APP_PATHS } from '@/constants/navigation';
-import { IconButton } from '@/components/ui/IconButton';
 
 export function CreatePostEntry() {
   const navigate = useNavigate();
@@ -13,15 +12,15 @@ export function CreatePostEntry() {
         <p className="font-urdu text-title-large font-semibold text-primary">کچھ سنانا ہے؟</p>
         <p className="mt-xs font-naskh text-body-small text-subtle">کوئی نئی خبر، دلچسپ قصہ یا مزاحیہ بات؟</p>
       </div>
-      <IconButton
-        icon={<Plus aria-hidden="true" className="h-6 w-6 stroke-[2.5]" />}
+      <button
+        type="button"
         aria-label="کچھ سنانا ہے؟"
-        tooltip="نئی بات سنائیں"
-        variant="primary"
-        size="large"
-        className="shrink-0 rounded-full"
+        title="نئی بات سنائیں"
         onClick={() => navigate(APP_PATHS.create)}
-      />
+        className="focus-ring inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-action-primary text-on-primary shadow-sm transition-colors hover:bg-action-primary-hover active:bg-action-primary-pressed"
+      >
+        <Plus aria-hidden="true" className="h-6 w-6 stroke-[2.5]" />
+      </button>
     </div>
   );
 }
