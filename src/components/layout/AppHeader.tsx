@@ -33,7 +33,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
 
   return (
     <header className="sticky top-0 z-30 bg-[#4e2a14] text-[#fff8eb] shadow-md">
-      <div className="mx-auto flex min-h-[104px] max-w-[1440px] items-center justify-between gap-lg px-lg py-md sm:px-xl lg:px-3xl">
+      <div className="mx-auto flex min-h-[104px] max-w-[1440px] items-center justify-between gap-md px-lg py-md sm:px-xl lg:px-3xl">
         {/* Right side (RTL start): Chai Cup Illustration + Brand Title + Prominent Tagline */}
         <div className="flex shrink-0 items-center gap-md">
           <IconButton
@@ -62,53 +62,55 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
           </Link>
         </div>
 
-        {/* Center: Clean Cream Pill Search Input */}
-        <form className="hidden min-w-0 max-w-xl flex-1 lg:block" role="search" onSubmit={submitSearch}>
-          <div className="relative flex items-center">
-            <input
-              type="search"
-              aria-label="تلاش"
-              placeholder="تلاش"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              className="focus-ring h-12 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-12 ps-6 text-center font-urdu text-body font-medium text-[#35251c] placeholder:text-[#7a6856] shadow-inner transition-colors focus:bg-white"
-            />
-            {query ? (
+        {/* Center-Left: Clean Cream Pill Search Input with left-aligned text */}
+        <div className="flex min-w-0 flex-1 items-center justify-end gap-md lg:gap-lg">
+          <form className="hidden min-w-0 max-w-xl flex-1 lg:block" role="search" onSubmit={submitSearch}>
+            <div className="relative flex items-center">
+              <input
+                type="search"
+                aria-label="تلاش"
+                placeholder="تلاش"
+                value={query}
+                onChange={(event) => setQuery(event.target.value)}
+                className="focus-ring h-12 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-12 ps-6 text-left font-urdu text-body font-medium text-[#35251c] placeholder:text-[#7a6856] shadow-inner transition-colors focus:bg-white"
+              />
+              {query ? (
+                <button
+                  type="button"
+                  aria-label="تلاش صاف کریں"
+                  onClick={() => setQuery('')}
+                  className="absolute end-11 flex h-7 w-7 items-center justify-center rounded-full text-[#62442c] hover:bg-[#e6d8c5]/60"
+                >
+                  <X aria-hidden="true" className="h-4 w-4" />
+                </button>
+              ) : null}
               <button
-                type="button"
-                aria-label="تلاش صاف کریں"
-                onClick={() => setQuery('')}
-                className="absolute end-11 flex h-7 w-7 items-center justify-center rounded-full text-[#62442c] hover:bg-[#e6d8c5]/60"
+                type="submit"
+                aria-label="تلاش کریں"
+                className="absolute end-4 flex h-8 w-8 items-center justify-center rounded-full text-[#35251c] transition-colors hover:bg-[#e6d8c5]/50"
               >
-                <X aria-hidden="true" className="h-4 w-4" />
+                <Search aria-hidden="true" className="h-5 w-5 stroke-[2.2]" />
               </button>
-            ) : null}
-            <button
-              type="submit"
-              aria-label="تلاش کریں"
-              className="absolute end-4 flex h-8 w-8 items-center justify-center rounded-full text-[#35251c] transition-colors hover:bg-[#e6d8c5]/50"
-            >
-              <Search aria-hidden="true" className="h-5 w-5 stroke-[2.2]" />
-            </button>
-          </div>
-        </form>
+            </div>
+          </form>
 
-        {/* Left side (RTL end): Tea Balance Pill + Notifications + My Dera Button */}
-        <div className="flex shrink-0 items-center justify-end gap-sm sm:gap-md">
-          <TeaBalanceIndicator className="hidden md:inline-flex" />
-          <div className="text-[#fff8eb] [&_button]:border-[#e0a83b]/50 [&_button]:bg-[#5c3319] [&_button]:text-[#fff8eb] [&_button:hover]:bg-[#6e3e20]">
-            <NotificationIndicator />
+          {/* Left side (RTL end): Compact Tea Balance Pill + Notifications + My Dera Button */}
+          <div className="flex shrink-0 items-center justify-end gap-sm sm:gap-md">
+            <TeaBalanceIndicator className="hidden md:inline-flex" />
+            <div className="text-[#fff8eb] [&_button]:border-[#e0a83b]/50 [&_button]:bg-[#5c3319] [&_button]:text-[#fff8eb] [&_button:hover]:bg-[#6e3e20]">
+              <NotificationIndicator />
+            </div>
+            <div className="hidden sm:block">
+              <ProfileMenu />
+            </div>
+            <Link
+              to={APP_PATHS.profile}
+              className={cn('focus-ring rounded-full border-2 border-[#e0a83b] sm:hidden')}
+              aria-label="میرا ڈیرہ"
+            >
+              <Avatar src={currentUser.avatarReference} character={currentUser.character} alt={currentUser.displayName} size="sm" />
+            </Link>
           </div>
-          <div className="hidden sm:block">
-            <ProfileMenu />
-          </div>
-          <Link
-            to={APP_PATHS.profile}
-            className={cn('focus-ring rounded-full border-2 border-[#e0a83b] sm:hidden')}
-            aria-label="میرا ڈیرہ"
-          >
-            <Avatar src={currentUser.avatarReference} character={currentUser.character} alt={currentUser.displayName} size="sm" />
-          </Link>
         </div>
       </div>
 
@@ -121,7 +123,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
             placeholder="تلاش"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            className="focus-ring h-11 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-11 ps-5 text-center font-urdu text-body-small text-[#35251c] placeholder:text-[#7a6856]"
+            className="focus-ring h-11 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-11 ps-5 text-left font-urdu text-body-small text-[#35251c] placeholder:text-[#7a6856]"
           />
           <button
             type="submit"
