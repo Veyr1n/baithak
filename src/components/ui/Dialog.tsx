@@ -104,9 +104,12 @@ export function Dialog({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-[var(--color-overlay)] px-lg py-xl" role="presentation">
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-[var(--color-overlay)] p-lg sm:p-xl"
+      role="presentation"
+    >
       <div
-        className="absolute inset-0"
+        className="fixed inset-0"
         aria-hidden="true"
         onClick={closeOnOverlayClick ? onClose : undefined}
       />
@@ -117,11 +120,11 @@ export function Dialog({
         aria-labelledby={titleId}
         aria-describedby={description ? descriptionId : undefined}
         className={cn(
-          'relative z-10 w-full max-w-lg rounded-xl border-2 bg-surface shadow-lg',
+          'relative z-10 my-auto flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-xl border-2 bg-surface shadow-lg',
           toneClasses[tone],
         )}
       >
-        <div className="flex items-start justify-between gap-lg border-b border-border px-xl py-lg">
+        <div className="flex shrink-0 items-start justify-between gap-lg border-b border-border px-xl py-lg">
           <div>
             <h2 id={titleId} className="font-urdu text-heading-3 font-semibold text-primary">
               {title}
@@ -134,8 +137,16 @@ export function Dialog({
           </div>
           <IconButton icon={<X aria-hidden="true" className="h-5 w-5" />} aria-label="بند کریں" onClick={onClose} />
         </div>
-        {children && <div className="px-xl py-xl">{children}</div>}
-        {footer && <div className="flex flex-wrap justify-start gap-md border-t border-border px-xl py-lg">{footer}</div>}
+        {children && (
+          <div className="min-h-0 flex-1 overflow-y-auto px-xl py-lg">
+            {children}
+          </div>
+        )}
+        {footer && (
+          <div className="flex shrink-0 flex-wrap justify-start gap-md border-t border-border bg-surface px-xl py-lg">
+            {footer}
+          </div>
+        )}
       </div>
     </div>
   );
