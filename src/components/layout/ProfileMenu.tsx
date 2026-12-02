@@ -60,14 +60,14 @@ export function ProfileMenu() {
       <button
         ref={triggerRef}
         type="button"
-        className="focus-ring inline-flex min-h-11 items-center gap-sm rounded-full border-2 border-[#e0a83b] bg-[#5c3319] px-lg py-xs text-[#fff8eb] shadow-sm transition-colors hover:bg-[#6e3e20]"
+        className="focus-ring inline-flex h-11 items-center justify-center gap-sm rounded-full border-2 border-[#e0a83b] bg-[#5c3319] px-lg text-[#fff8eb] shadow-sm transition-colors hover:bg-[#6e3e20]"
         aria-haspopup="menu"
         aria-expanded={open}
         aria-label="میرا ڈیرہ مینو"
         onClick={() => setOpen((current) => !current)}
       >
-        <span className="whitespace-nowrap font-urdu text-body-small font-bold leading-none">میرا ڈیرہ</span>
-        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#fff8eb] text-[#4e2a14]">
+        <span className="whitespace-nowrap font-naskh text-body-small font-bold leading-normal">میرا ڈیرہ</span>
+        <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#fff8eb] text-[#4e2a14]">
           <UserRound aria-hidden="true" className="h-4 w-4" />
         </span>
       </button>
@@ -77,8 +77,8 @@ export function ProfileMenu() {
           <div className="mb-sm flex items-center gap-md border-b border-border px-md py-sm">
             <Avatar src={currentUser.avatarReference} character={currentUser.character} alt={currentUser.displayName} size="md" />
             <div className="min-w-0">
-              <p className="truncate font-urdu text-body-small font-semibold text-primary">{currentUser.displayName}</p>
-              <p className="font-urdu text-caption text-subtle">بیٹھک کے رکن</p>
+              <p className="truncate font-naskh text-body-small font-semibold text-primary">{currentUser.displayName}</p>
+              <p className="font-naskh text-caption text-subtle">بیٹھک کے رکن</p>
             </div>
           </div>
           {menuItems.map((item, index) => {
@@ -89,7 +89,7 @@ export function ProfileMenu() {
                 ref={index === 0 ? firstMenuItemRef : undefined}
                 to={item.to}
                 role="menuitem"
-                className="focus-ring flex min-h-11 items-center gap-md rounded-md px-md py-sm font-urdu text-body-small text-secondary hover:bg-muted hover:text-primary"
+                className="focus-ring flex min-h-11 items-center gap-md rounded-md px-md py-sm font-naskh text-body-small text-secondary hover:bg-muted hover:text-primary"
                 onClick={() => setOpen(false)}
               >
                 <Icon aria-hidden="true" className="h-5 w-5 text-action-brand" />
