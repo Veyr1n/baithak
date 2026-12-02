@@ -33,7 +33,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
 
   return (
     <header className="sticky top-0 z-30 bg-[#4e2a14] text-[#fff8eb] shadow-md">
-      <div className="mx-auto flex min-h-[104px] max-w-[1440px] items-center justify-between gap-xl px-lg py-md sm:px-xl lg:px-3xl">
+      <div className="mx-auto flex min-h-[124px] max-w-[1440px] items-center justify-between gap-xl px-lg py-lg sm:px-xl lg:px-3xl">
         {/* Right side (RTL start): Brand Logo + Search Bar right beside it */}
         <div className="flex min-w-0 flex-1 items-center gap-xl lg:gap-2xl">
           <div className="flex shrink-0 items-center gap-md">
@@ -45,21 +45,21 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
               className="border-[#e0a83b]/50 bg-[#5c3319] text-[#fff8eb] hover:bg-[#6e3e20] lg:hidden"
               onClick={onMenuOpen}
             />
-            <Link to={APP_PATHS.home} className="focus-ring group flex items-center gap-md rounded-lg py-xs">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center sm:h-16 sm:w-16">
-                <DecorativePattern
-                  variant="chai-cup"
-                  className="h-full w-full object-contain drop-shadow-sm transition-transform duration-200 group-hover:scale-105"
-                />
-              </div>
-              <div className="flex flex-col justify-center">
-                <span className="block font-urdu text-[34px] font-bold leading-[1.15] text-[#fff8eb] sm:text-[40px]">
+            <Link to={APP_PATHS.home} className="focus-ring group flex flex-col justify-center rounded-lg py-xs">
+              <div className="flex items-center gap-md">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center sm:h-14 sm:w-14">
+                  <DecorativePattern
+                    variant="chai-cup"
+                    className="h-full w-full object-contain drop-shadow-sm transition-transform duration-200 group-hover:scale-105"
+                  />
+                </div>
+                <span className="block font-urdu text-[34px] font-bold leading-[1.55] text-[#fff8eb] sm:text-[38px]">
                   بیٹھک
                 </span>
-                <span className="mt-1 block font-urdu text-[16px] font-semibold leading-snug text-[#ffd269] sm:text-[18px]">
-                  چائے ٹھنڈی، باتیں گرم
-                </span>
               </div>
+              <span className="mt-1 block font-urdu text-[16px] font-semibold leading-[1.6] text-[#ffd269] sm:text-[17px]">
+                چائے ٹھنڈی، باتیں گرم
+              </span>
             </Link>
           </div>
 
@@ -73,7 +73,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
                 placeholder="تلاش"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                className="focus-ring h-12 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-6 ps-12 text-right font-urdu text-body font-medium text-[#35251c] placeholder:text-[#7a6856] shadow-inner transition-colors focus:bg-white"
+                className="focus-ring h-12 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-6 ps-12 text-right font-naskh text-body font-medium leading-normal text-[#35251c] placeholder:text-[#7a6856] shadow-inner transition-colors focus:bg-white"
               />
               {query ? (
                 <button
@@ -88,7 +88,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
               <button
                 type="submit"
                 aria-label="تلاش کریں"
-                className="absolute start-4 flex h-8 w-8 items-center justify-center rounded-full text-[#35251c] transition-colors hover:bg-[#e6d8c5]/50"
+                className="absolute start-3.5 flex h-8 w-8 items-center justify-center rounded-full text-[#35251c] transition-colors hover:bg-[#e6d8c5]/50"
               >
                 <Search aria-hidden="true" className="h-5 w-5 stroke-[2.2]" />
               </button>
@@ -125,7 +125,7 @@ export function AppHeader({ onMenuOpen }: AppHeaderProps) {
             placeholder="تلاش"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            className="focus-ring h-11 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-5 ps-11 text-right font-urdu text-body-small text-[#35251c] placeholder:text-[#7a6856]"
+            className="focus-ring h-11 w-full rounded-full border border-[#e6d8c5] bg-[#faf1e2] pe-5 ps-11 text-right font-naskh text-body-small leading-normal text-[#35251c] placeholder:text-[#7a6856]"
           />
           <button
             type="submit"
