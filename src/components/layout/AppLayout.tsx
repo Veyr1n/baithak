@@ -3,7 +3,6 @@ import { Outlet, useLocation } from 'react-router-dom';
 
 import { AppFooter } from '@/components/layout/AppFooter';
 import { AppHeader } from '@/components/layout/AppHeader';
-import { DecorativeTopBorder } from '@/components/layout/DecorativeTopBorder';
 import { MainContent } from '@/components/layout/MainContent';
 import { MobileNavigation } from '@/components/layout/MobileNavigation';
 import { NavigationSidebar } from '@/components/layout/NavigationSidebar';
@@ -29,7 +28,6 @@ export function AppLayout({ showSupportingSidebar = true, wideContent = false }:
       <a href="#main-content" className="skip-link focus-ring z-50 rounded-md bg-action-secondary px-lg py-sm font-naskh text-body-small text-on-secondary">
         مرکزی مواد پر جائیں
       </a>
-      <DecorativeTopBorder />
       <AppHeader onMenuOpen={() => setDrawer('menu')} />
       <div className={cn(
         'mx-auto grid max-w-[1440px] items-start gap-xl px-lg py-xl sm:px-xl lg:px-3xl lg:py-2xl',
