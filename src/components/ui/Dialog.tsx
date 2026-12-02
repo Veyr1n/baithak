@@ -1,6 +1,7 @@
 import { X } from 'lucide-react';
 import { useEffect, useId, useRef } from 'react';
 import type { ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 
 import { IconButton } from '@/components/ui/IconButton';
 import { cn } from '@/utils/cn';
@@ -99,17 +100,29 @@ export function Dialog({
     };
   }, [onClose, open]);
 
-  if (!open) {
+  if (!open || typeof document === 'undefined') {
     return null;
   }
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-[var(--color-overlay)] p-lg sm:p-xl"
+      style={{
+        position: 'fixed',
+        top: 0,
+        left: 0,
+        width: '100vw',
+        height: '100dvh',
+        zIndex: 9999,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '16px',
+      }}
+      className="bg-[var(--color-overlay)]"
       role="presentation"
     >
       <div
-        className="fixed inset-0"
+        style={{ position: 'fixed', top: 0, left: 0, width: '100vw', height: '100dvh' }}
         aria-hidden="true"
         onClick={closeOnOverlayClick ? onClose : undefined}
       />
@@ -119,8 +132,13 @@ export function Dialog({
         aria-modal="true"
         aria-labelledby={titleId}
         aria-describedby={description ? descriptionId : undefined}
+        style={{
+          maxHeight: '88dvh',
+          display: 'flex',
+          flexDirection: 'column',
+        }}
         className={cn(
-          'relative z-10 my-auto flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-xl border-2 bg-surface shadow-lg',
+          'relative z-10 w-full max-w-2xl overflow-hidden rounded-xl border-2 bg-surface shadow-lg',
           toneClasses[tone],
         )}
       >
@@ -138,7 +156,7 @@ export function Dialog({
           <IconButton icon={<X aria-hidden="true" className="h-5 w-5" />} aria-label="بند کریں" onClick={onClose} />
         </div>
         {children && (
-          <div className="min-h-0 flex-1 overflow-y-auto px-xl py-lg">
+          <div style={{ flex: '1 1 auto', overflowY: 'auto', minHeight: 0 }} className="px-xl py-lg">
             {children}
           </div>
         )}
@@ -148,6 +166,7 @@ export function Dialog({
           </div>
         )}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
