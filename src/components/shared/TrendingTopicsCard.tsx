@@ -13,11 +13,16 @@ export function TrendingTopicsCard() {
   const topics = useMemo(() => rankTrendingPosts(availablePosts.filter((post) => !isHidden(post.id)), { period: 'all', roomId: 'all' }, getDisplayedVoteScore, getDisplayedCommentCount).slice(0, 5), [availablePosts, getDisplayedCommentCount, getDisplayedVoteScore, isHidden]);
 
   return (
-    <Card variant="elevated" as="section">
-      <CardHeader>
-        <div className="flex items-center gap-sm"><span className="flex h-9 w-9 items-center justify-center rounded-full bg-status-subtle-warning text-status-warning"><Flame aria-hidden="true" className="h-5 w-5" /></span><CardTitle>گرما گرم موضوعات</CardTitle></div>
+    <Card variant="elevated" as="section" className="overflow-hidden border border-[#b59779]/60">
+      <CardHeader className="border-b border-[#3b1f0e] bg-[#4e2a14] px-lg py-md text-[#fff8eb]">
+        <div className="flex items-center gap-sm">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e0a83b]/40 bg-[#5c3319] text-[#ffd269]">
+            <Flame aria-hidden="true" className="h-5 w-5" />
+          </span>
+          <CardTitle className="text-[#fff8eb]">گرما گرم موضوعات</CardTitle>
+        </div>
       </CardHeader>
-      <CardContent>
+      <CardContent className="pt-lg">
         {topics.length === 0 ? (
           <EmptyState heading="ابھی کوئی گرم موضوع نہیں" description="چائے کے بعد شاید کوئی نئی بات نکل آئے۔" />
         ) : (
