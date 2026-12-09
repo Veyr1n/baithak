@@ -30,7 +30,7 @@ export type BaithakCharacter =
   | 'نیلا طوطا'
   | 'بڑا بزرگ'
   | 'چائے والا'
-  | 'محلے کی خالہ'
+  | 'محلے کی آنٹی'
   | 'خاموش جاسوس';
 
 export interface User {
