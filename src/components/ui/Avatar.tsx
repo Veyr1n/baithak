@@ -12,7 +12,7 @@ export const BAITHAK_CHARACTERS = [
   'نیلا طوطا',
   'بڑا بزرگ',
   'چائے والا',
-  'محلے کی خالہ',
+  'محلے کی آنٹی',
   'خاموش جاسوس',
 ] as const satisfies readonly BaithakCharacter[];
 export type { BaithakCharacter } from '@/types';
@@ -43,7 +43,7 @@ const characterClasses: Record<BaithakCharacter, string> = {
   'نیلا طوطا': 'bg-[#dceaf0] text-[#2e6478]',
   'بڑا بزرگ': 'bg-muted text-secondary',
   'چائے والا': 'bg-[#f3dfd1] text-action-brand',
-  'محلے کی خالہ': 'bg-status-subtle-error text-status-error',
+  'محلے کی آنٹی': 'bg-status-subtle-error text-status-error',
   'خاموش جاسوس': 'bg-[#e6e0ef] text-[#665080]',
 };
 
